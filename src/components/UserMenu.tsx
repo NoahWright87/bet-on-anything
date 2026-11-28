@@ -7,6 +7,7 @@ import { useTable } from "../lib/useTable";
 import { usePlayer } from "../lib/player";
 import { tableCodeFromParam } from "../lib/roomCode";
 import TableSettingsDialog from "./TableSettingsDialog";
+import { COPY } from "../content/copy";
 
 /** Avatar in the header; opens the account menu. Account (and, for now, host) controls live here: the host gets Table settings. */
 export default function UserMenu() {
@@ -56,13 +57,13 @@ export default function UserMenu() {
         <Modal
           open
           onClose={() => setConfirmClose(false)}
-          title="Close this table?"
+          title={COPY.tableSettings.closeConfirmTitle.text}
           actions={[
             { label: "Keep open", variant: "secondary" },
             { label: "Close table", variant: "danger", onClick: table.closeTable },
           ]}
         >
-          <Text>Nobody can place new bets afterward. Open bets can still be settled.</Text>
+          <Text>{COPY.tableSettings.closeConfirmBody.text}</Text>
         </Modal>
       )}
     </>

@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { Button, Input, Text } from "../ui";
 import { createTable } from "../lib/api";
 import { ROOM_CODE_LENGTH, sanitizeRoomCode } from "../lib/roomCode";
+import { COPY } from "../content/copy";
 
 export default function Home() {
   const [roomCode, setRoomCode] = useState("");
@@ -67,11 +68,8 @@ export default function Home() {
           </p>
         )}
         <details className="about-details">
-          <summary>What is this?</summary>
-          <Text>
-            Bet on Anything is a game for friends and family. One person hosts a table, everyone
-            else joins with the room code, and you wager chips on whatever is going on around you.
-          </Text>
+          <summary>{COPY.home.whatIsThis.text}</summary>
+          <Text>{COPY.home.whatIsThisBody.text}</Text>
         </details>
       </div>
     </>

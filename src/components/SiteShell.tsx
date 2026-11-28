@@ -8,6 +8,7 @@ import TableFooter from "./TableFooter";
 import UserMenu from "./UserMenu";
 import Logo from "./Logo";
 import InfrastructureLinks from "./InfrastructureLinks";
+import { COPY } from "../content/copy";
 
 const NAV = [
   { text: "Home", href: "/" },
@@ -56,7 +57,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
           center={
             <NextLink href="/" className="site-title">
               <Logo className="site-logo" />
-              <Heading level={1}>Bet on Anything</Heading>
+              <Heading level={1}>{COPY.site.name.text}</Heading>
             </NextLink>
           }
           right={<UserMenu />}

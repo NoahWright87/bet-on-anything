@@ -11,6 +11,7 @@ import OptionDialog from "../../../components/OptionDialog";
 import { getStoredName } from "../../../lib/player";
 import { useTable } from "../../../lib/useTable";
 import { tableCodeFromParam } from "../../../lib/roomCode";
+import { COPY } from "../../../content/copy";
 
 export default function Table() {
   const { id } = useParams<{ id: string }>();
@@ -26,8 +27,8 @@ export default function Table() {
   if (t.status === "missing") {
     return (
       <div className="page">
-        <Card title="No such table">
-          <Text tone="muted">Check the room code with whoever is hosting, or start a table of your own.</Text>
+        <Card title={COPY.table.missingTitle.text}>
+          <Text tone="muted">{COPY.table.missingBody.text}</Text>
           <Button onClick={() => router.push("/")}>Back home</Button>
         </Card>
       </div>
@@ -48,7 +49,7 @@ export default function Table() {
   if (!t.ready) {
     return (
       <div className="page">
-        <Text tone="muted">{t.notice ?? "Joining the table…"}</Text>
+        <Text tone="muted">{t.notice ?? COPY.table.joining.text}</Text>
       </div>
     );
   }
@@ -74,12 +75,12 @@ export default function Table() {
       </Button>
 
       {t.closed && (
-        <Card flat title="This table is closed">
-          <Text tone="muted">No new bets, but any open bets can still be settled.</Text>
+        <Card flat title={COPY.table.closedTitle.text}>
+          <Text tone="muted">{COPY.table.closedBody.text}</Text>
         </Card>
       )}
 
-      {t.bets.length === 0 && !t.closed && <Text tone="muted">No bets yet. Tap BET to start one.</Text>}
+      {t.bets.length === 0 && !t.closed && <Text tone="muted">{COPY.table.noBets.text}</Text>}
       {t.bets.map((bet) => (
         <BetCard
           key={bet.id}
