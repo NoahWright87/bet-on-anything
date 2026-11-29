@@ -12,6 +12,7 @@ import {
 } from "../../shared/bets";
 import { formatChips } from "../lib/formatChips";
 import { playerColor } from "../lib/colors";
+import { COPY, fill } from "../content/copy";
 
 /** Tap an outcome chip: see who backed it, bet on it, or (tucked away) say it was the winner. */
 export default function OptionDialog({
@@ -85,9 +86,9 @@ export default function OptionDialog({
 
         {isNotThat && (
           <Text tone="muted">
-            Wins if none of the guesses do.
-            {houseStake(bet, settings) > 0 && ` The house has put in ${houseStake(bet, settings)}.`}
-            {canBet && " Risky: more guesses can be added later."}
+            {COPY.option.notThatHelp.text}
+            {houseStake(bet, settings) > 0 && ` ${fill(COPY.option.notThatHouse, { n: houseStake(bet, settings) })}`}
+            {canBet && ` ${COPY.option.notThatRisk.text}`}
           </Text>
         )}
 
@@ -114,7 +115,7 @@ export default function OptionDialog({
             <summary>Settle this bet</summary>
             <div className="bet-form">
               <Text tone="muted">
-                {settings.confirmationsRequired} different people need to agree before chips are paid out. Mark more than one guess for a tie.
+                {fill(COPY.option.settleHelp, { n: settings.confirmationsRequired })}
               </Text>
               <Button
                 variant="outline"

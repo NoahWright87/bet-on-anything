@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Button, Input, Modal, Text } from "@noahwright/design";
 import type { TableSettings } from "../../shared/bets";
+import { COPY } from "../content/copy";
 
 /** Host-only table settings. Mounted only while open, so the form starts from the current values. */
 export default function TableSettingsDialog({
@@ -40,11 +41,7 @@ export default function TableSettingsDialog({
   return (
     <Modal open onClose={onClose} title="Table settings" actions={[{ label: "Cancel", variant: "secondary" }]}>
       <form className="bet-form" onSubmit={submit}>
-        <Text tone="muted">
-          Every time someone bets on a guess, the house adds free chips to &ldquo;Not that&rdquo;: a percentage of that
-          bet, but at least the minimum. The more people bet, the bigger the pot for whoever wins. Set both to 0 for
-          no free chips. Applies to open bets.
-        </Text>
+        <Text tone="muted">{COPY.tableSettings.help.text}</Text>
         <Input
           label="House bid (% of each bet)"
           name="houseBidPercent"

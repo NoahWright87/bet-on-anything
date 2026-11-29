@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Button, Input, Modal, Text } from "@noahwright/design";
 import { MAX_NAME_LENGTH } from "../../shared/limits";
+import { COPY } from "../content/copy";
 
 /**
  * Asks who you are the first time you sit at a table (and again if the name is taken there).
@@ -36,11 +37,11 @@ export default function NamePrompt({
       open
       onClose={onLeave}
       closeOnBackdrop={false}
-      title="What's your name?"
+      title={COPY.namePrompt.title.text}
       actions={[{ label: "Back", variant: "secondary" }]}
     >
       <form className="bet-form" onSubmit={submit}>
-        <Text tone="muted">Your friends will see this on your chips and bets. Use the same name next time to keep your seat.</Text>
+        <Text tone="muted">{COPY.namePrompt.hint.text}</Text>
         <Input
           label="Your name"
           name="playerName"

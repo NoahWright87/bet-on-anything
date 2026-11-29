@@ -4,10 +4,11 @@ import "./globals.css";
 import SiteShell from "../components/SiteShell";
 import { theme, darkTheme } from "../lib/theme";
 import { buildThemeCss } from "../lib/themeCss";
+import { COPY } from "../content/copy";
 
 export const metadata: Metadata = {
-  title: "Bet on Anything",
-  description: "Make friendly wagers on anything, with friends.",
+  title: COPY.site.name.text,
+  description: COPY.site.metaDescription.text,
 };
 
 // Applies the saved (or system) theme before first paint so there is no flash.
