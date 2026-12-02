@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import "@noahwright/design/styles.css";
 import "./globals.css";
 import SiteShell from "../components/SiteShell";
-import { theme, darkTheme } from "../lib/theme";
-import { buildThemeCss } from "../lib/themeCss";
 import { COPY } from "../content/copy";
 
 export const metadata: Metadata = {
@@ -19,7 +17,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <style id="nw-theme" dangerouslySetInnerHTML={{ __html: buildThemeCss(theme, darkTheme) }} />
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
       </head>
       <body>

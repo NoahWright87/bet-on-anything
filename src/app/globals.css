@@ -1,5 +1,5 @@
-/* Shared design system, with NoahWrightDev2026's light/dark brand palettes
-   injected by layout.tsx. */
+/* Shared design system; its default light/dark palettes are the same orange
+   and purple as NoahWrightDev2026. */
 html, body {
   max-width: 100%;
   overflow-x: clip;
