@@ -43,7 +43,7 @@ export const COPY = {
     whatIsThis: { author: "ai", text: "What is this?" },
     whatIsThisBody: {
       author: "ai",
-      text: "Bet on Anything is a game for friends and family. One person hosts a table, everyone else joins with the room code, and you wager chips on whatever is going on around you.",
+      text: "A game for friends and family. One person hosts a table, everyone else joins with the room code, and you bet chips on whatever's happening around you.",
     },
   },
 
