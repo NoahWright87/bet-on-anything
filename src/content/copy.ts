@@ -41,9 +41,14 @@ export const COPY = {
 
   home: {
     whatIsThis: { author: "ai", text: "What is this?" },
+    /** Paragraphs are split on a blank line; `*word*` is shown in italics. */
     whatIsThisBody: {
-      author: "ai",
-      text: "Bet on Anything is a game for friends and family. One person hosts a table, everyone else joins with the room code, and you wager chips on whatever is going on around you.",
+      author: "noah",
+      text: [
+        "Ever find yourself watching a show and making predictions about what will happen? Time to put your (virtual) money where your mouth is!",
+        "Invite your friends, family, coworkers, whoever and Bet on *Anything*! Which reality TV contestant gets eliminated next? How many pharmaceutical ads will be in the next commercial break? Will Gordon Ramsay yell \"IT'S RAW!\" about fish or beef? You tell me!",
+        "It's all the fun of sports betting without the crippling financial realities of a gambling addiction. Place your bets, and finally prove how good you are at predicting things!",
+      ].join("\n\n"),
     },
   },
 
