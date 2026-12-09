@@ -57,7 +57,7 @@ export const COPY = {
     cardTitle: { author: "ai", text: "What is this?" },
     body: {
       author: "ai",
-      text: "A tiny side project for making friendly wagers with friends. Create a table, share the room code, and keep score. It's a work in progress.",
+      text: "A tiny side project for friendly bets with friends. Start a table, share the room code, and keep score. Still a work in progress.",
     },
     /** `{noah}` and `{design}` become links. */
     credit: { author: "ai", text: "A side project by {noah}, styled with {design}." },
