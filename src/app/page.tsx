@@ -69,9 +69,16 @@ export default function Home() {
         )}
         <details className="about-details">
           <summary>{COPY.home.whatIsThis.text}</summary>
-          <Text>{COPY.home.whatIsThisBody.text}</Text>
+          {COPY.home.whatIsThisBody.text.split("\n\n").map((paragraph) => (
+            <Text key={paragraph}>{withItalics(paragraph)}</Text>
+          ))}
         </details>
       </div>
     </>
   );
+}
+
+/** Shows `*word*` in the copy as italics. */
+function withItalics(text: string) {
+  return text.split(/\*([^*]+)\*/).map((part, i) => (i % 2 === 1 ? <em key={i}>{part}</em> : part));
 }
