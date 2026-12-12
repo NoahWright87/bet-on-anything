@@ -12,6 +12,6 @@
 
   // Comma-separated browser origins allowed to call the API (CORS) and open WebSockets.
   "vars": {
-    "ALLOWED_ORIGINS": "http://localhost:3000,https://bet-on-anything.netlify.app"
+    "ALLOWED_ORIGINS": "http://localhost:3000,https://bet-on-anything.netlify.app,https://boa.noahwright.dev"
   }
 }
