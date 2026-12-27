@@ -40,24 +40,20 @@ export const COPY = {
   },
 
   home: {
-    whatIsThis: { author: "ai", text: "What is this?" },
+    /** Button under the join/host bar; opens the About page. */
+    aboutButton: { author: "noah", text: "What is 'Bet on Anything'?" },
+  },
+
+  about: {
+    heading: { author: "noah", text: "About this site" },
     /** Paragraphs are split on a blank line; `*word*` is shown in italics. */
-    whatIsThisBody: {
+    body: {
       author: "noah",
       text: [
         "Ever find yourself watching a show and making predictions about what will happen? Time to put your (virtual) money where your mouth is!",
         "Invite your friends, family, coworkers, whoever and Bet on *Anything*! Which reality TV contestant gets eliminated next? How many pharmaceutical ads will be in the next commercial break? Will Gordon Ramsay yell \"IT'S RAW!\" about fish or beef? You tell me!",
         "It's all the fun of sports betting without the crippling financial realities of a gambling addiction. Place your bets, and finally prove how good you are at predicting things!",
       ].join("\n\n"),
-    },
-  },
-
-  about: {
-    eyebrow: { author: "ai", text: "About" },
-    cardTitle: { author: "ai", text: "What is this?" },
-    body: {
-      author: "ai",
-      text: "A tiny side project for making friendly wagers with friends. Create a table, share the room code, and keep score. It's a work in progress.",
     },
     /** `{noah}` and `{design}` become links. */
     credit: { author: "ai", text: "A side project by {noah}, styled with {design}." },
