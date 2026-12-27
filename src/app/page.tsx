@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Button, Input, Text } from "../ui";
+import { Button, Input } from "../ui";
 import { createTable } from "../lib/api";
 import { ROOM_CODE_LENGTH, sanitizeRoomCode } from "../lib/roomCode";
 import { COPY } from "../content/copy";
@@ -67,18 +67,13 @@ export default function Home() {
             {hostError}
           </p>
         )}
-        <details className="about-details">
-          <summary>{COPY.home.whatIsThis.text}</summary>
-          {COPY.home.whatIsThisBody.text.split("\n\n").map((paragraph) => (
-            <Text key={paragraph}>{withItalics(paragraph)}</Text>
-          ))}
-        </details>
+        <div className="about-link">
+          <Button variant="outline" onClick={() => router.push("/about")}>
+            {COPY.home.aboutButton.text}
+          </Button>
+        </div>
       </div>
     </>
   );
 }
 
-/** Shows `*word*` in the copy as italics. */
-function withItalics(text: string) {
-  return text.split(/\*([^*]+)\*/).map((part, i) => (i % 2 === 1 ? <em key={i}>{part}</em> : part));
-}

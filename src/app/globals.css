@@ -186,14 +186,9 @@ a {
   }
 }
 
-.about-details {
-  color: color-mix(in srgb, var(--foreground) 70%, transparent);
-}
-
-.about-details summary {
-  cursor: pointer;
-  font-size: var(--text-sm);
-  margin-bottom: var(--spacing-sm);
+.about-link {
+  display: flex;
+  justify-content: center;
 }
 
 /* --- Table: sticky bottom bar --- */
