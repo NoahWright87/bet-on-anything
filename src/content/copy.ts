@@ -75,7 +75,7 @@ export const COPY = {
     joining: { author: "ai", text: "Joining the table…" },
     closedTitle: { author: "ai", text: "This table is closed" },
     closedBody: { author: "ai", text: "No new bets, but any open bets can still be settled." },
-    noBets: { author: "ai", text: "No bets yet. Tap BET to start one." },
+    noBets: { author: "ai", text: "No bets yet. Tap BET to get things going." },
   },
 
   namePrompt: {
