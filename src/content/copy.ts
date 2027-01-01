@@ -11,7 +11,7 @@
  * New copy goes here too, marked "ai" until he's had a go at it.
  *
  * Not in here (yet), and not marked:
- *   - Game controls and form bits: button labels (JOIN, HOST, BET, PLACE BET...),
+ *   - Game controls and form bits: button labels (JOIN, HOST, New Bet, PLACE BET...),
  *     input labels, validation messages, nav labels and the bet banners.
  *   - `shared/` (betting rules and the Worker's error messages, incl. "Not that").
  *   - `src/data/*` is left alone while an open PR is deleting it.
@@ -75,7 +75,6 @@ export const COPY = {
     joining: { author: "ai", text: "Joining the table…" },
     closedTitle: { author: "ai", text: "This table is closed" },
     closedBody: { author: "ai", text: "No new bets, but any open bets can still be settled." },
-    noBets: { author: "ai", text: "No bets yet. Tap BET to get things going." },
   },
 
   namePrompt: {
