@@ -71,7 +71,7 @@ export default function Table() {
         onClick={() => setNewBetOpen(true)}
         style={{ width: "100%", minHeight: "4.5rem", fontSize: "var(--text-xl)" }}
       >
-        BET
+        New Bet
       </Button>
 
       {t.closed && (
@@ -80,7 +80,6 @@ export default function Table() {
         </Card>
       )}
 
-      {t.bets.length === 0 && !t.closed && <Text tone="muted">{COPY.table.noBets.text}</Text>}
       {t.bets.map((bet) => (
         <BetCard
           key={bet.id}
